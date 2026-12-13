@@ -66,3 +66,4 @@ Exports land in the folder set under Preferences > Paths, as WAV by default with
 East West Ghostwriter is a product of East West. All trademarks and sample library names belong to their respective owners. Feature availability can vary by build.
 
 <!-- m:39955f9836 -->
+
